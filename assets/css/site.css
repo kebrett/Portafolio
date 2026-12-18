@@ -238,3 +238,22 @@ p { margin: 0 0 1em; }
 .diagram .d-slot { font-size: 11px; fill: var(--muted); text-anchor: end; font-family: var(--mono); }
 .figure-scroll { overflow-x: auto; }
 @media (max-width: 640px) { .figure-scroll .diagram { min-width: 620px; } .figure { padding: 16px; } }
+
+/* Pantallas reales (capturas locales) */
+.shots-note { margin: -6px 0 22px; font-size: .92rem; }
+.shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; align-items: start; }
+.shot { margin: 0; }
+.shot img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--line); box-shadow: 0 10px 30px rgba(20, 20, 20, .08); background: #fff; }
+.shot figcaption { margin-top: 10px; font-size: .9rem; color: var(--muted); line-height: 1.45; }
+.shot--wide { grid-column: span 4; }
+.shot--half { grid-column: span 2; }
+.shot--phone { grid-column: span 2; max-width: 300px; justify-self: center; }
+.shot--phone img { border-radius: 26px; }
+@media (min-width: 900px) {
+  .shot--wide { grid-column: span 2; }
+}
+@media (max-width: 640px) {
+  .shots { grid-template-columns: 1fr 1fr; gap: 16px; }
+  .shot--wide, .shot--half { grid-column: span 2; }
+  .shot--phone { grid-column: span 1; max-width: none; }
+}

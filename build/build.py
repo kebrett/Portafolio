@@ -240,6 +240,14 @@ def build_case(L, slug):
     out.append(f'<section class="section"><div class="wrap"><h2>{e(U["problem"])}</h2><div class="prose">{prob}</div></div></section>')
     feats = "".join(f"<li><b>{e(a)}</b><span>{e(b)}</span></li>" for a, b in C["built"])
     out.append(f'<section class="section"><div class="wrap"><h2>{e(U["built"])}</h2><ul class="features">{feats}</ul></div></section>')
+    if C.get("screens"):
+        pre = prefix_for(rel)
+        shots = "".join(
+            f'<figure class="shot shot--{k}"><img src="{pre}assets/img/{slug}/{f}" alt="{e(t)}" loading="lazy">'
+            f'<figcaption>{e(t)}</figcaption></figure>' for f, t, k in C["screens"])
+        out.append(f"""<section class="section"><div class="wrap"><h2>{e(U['screens'])}</h2>
+<p class="muted shots-note">{e(U['screens_note'])}</p>
+<div class="shots">{shots}</div></div></section>""")
     svg = DIAGRAMS[slug](L["lang"])
     out.append(f"""<section class="section"><div class="wrap"><h2>{e(U['architecture'])}</h2>
 <figure class="figure"><div class="figure-scroll">{svg}</div><figcaption>{e(C['diagram_caption'])}</figcaption></figure>
