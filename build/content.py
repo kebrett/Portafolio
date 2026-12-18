@@ -79,8 +79,8 @@ ES = {
         },
     },
     "reels": {
-        "title": "También hago el marketing",
-        "intro": "Escribo, grabo y edito los reels que promocionan Fudflow en Instagram y en Meta Ads. El montaje, los subtítulos y las portadas los hago con scripts de Python y FFmpeg.",
+        "title": "Fudflow tiene publicidad real",
+        "intro": "Fudflow no se queda en el código: tiene publicidad en Instagram y Meta Ads. Los videos los hice yo, a partir de lo que veo todos los días en los restaurantes: pedidos perdidos, comandas a mano, dueños que no saben cuánto vendieron. Entender ese problema es lo que me permite explicar el producto en un minuto.",
         "items": [
             ("reel-sistema-facil", "El sistema más fácil de usar", "1:15", "El reel que más gente llevó a mi perfil y abrió conversaciones de venta con dueños de restaurantes."),
             ("reel-dos-duenos", "Dos dueños, cuatro preguntas", "1:13", "Las mismas cuatro preguntas a un dueño sin software y a otro con software. Los dos personajes los hago yo."),
@@ -106,7 +106,7 @@ ES = {
             ("Lo que más uso", ["JavaScript", "React", "Node.js", "Express", "MongoDB", "HTML y CSS"]),
             ("En producción", ["Socket.IO", "APIs REST", "Capacitor (iOS y Android)", "Wompi", "Firebase y APNs", "Render", "Cloudflare R2", "Git y GitHub"]),
             ("En proyectos, con apoyo de IA", ["TypeScript", "Vue", "Rust y Tauri", "Python y FastAPI"]),
-            ("Producto y marca", ["Diseño de UX y UI", "Identidad de marca", "Levantamiento de requerimientos", "Capacitación y soporte", "Edición de video", "Meta Ads"]),
+            ("Producto y marca", ["Diseño de UX y UI", "Identidad de marca", "Levantamiento de requerimientos", "Capacitación y soporte"]),
         ],
     },
     "edu": {
@@ -376,8 +376,8 @@ EN = {
         },
     },
     "reels": {
-        "title": "I also do the marketing",
-        "intro": "I script, shoot and edit the reels that promote Fudflow on Instagram and Meta Ads. I build the edit, subtitles and covers with Python scripts and FFmpeg. The videos are in Spanish.",
+        "title": "Fudflow is out in the market",
+        "intro": "Fudflow isn't just code: it runs ads on Instagram and Meta. I made these videos myself, based on what I see in restaurants every day: lost orders, handwritten tickets, owners who don't know how much they sold. Understanding that problem is what lets me explain the product in one minute. The videos are in Spanish.",
         "items": [
             ("reel-sistema-facil", "The easiest system to use", "1:15", "The reel that brought the most people to my profile and started sales conversations with restaurant owners."),
             ("reel-dos-duenos", "Two owners, four questions", "1:13", "The same four questions to an owner without software and one with software. I play both characters."),
@@ -403,7 +403,7 @@ EN = {
             ("What I use most", ["JavaScript", "React", "Node.js", "Express", "MongoDB", "HTML and CSS"]),
             ("In production", ["Socket.IO", "REST APIs", "Capacitor (iOS and Android)", "Wompi", "Firebase and APNs", "Render", "Cloudflare R2", "Git and GitHub"]),
             ("In projects, with AI assistance", ["TypeScript", "Vue", "Rust and Tauri", "Python and FastAPI"]),
-            ("Product and brand", ["UX and UI design", "Brand identity", "Requirements gathering", "Training and support", "Video editing", "Meta Ads"]),
+            ("Product and brand", ["UX and UI design", "Brand identity", "Requirements gathering", "Training and support"]),
         ],
     },
     "edu": {
